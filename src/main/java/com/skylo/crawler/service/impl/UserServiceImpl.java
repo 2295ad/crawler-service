@@ -15,6 +15,6 @@ public class UserServiceImpl implements UserService {
   @Override
   public UserDTO fetchUserDetails(UserRequest userRequest) {
     log.info("fetch user details ");
-    return UserDTO.builder().firstName(userRequest.getUserId()).lastName("name").build();
+    return UserDTO.builder().transaction(userRequest.getTransaction()).lastName("name").build();
   }
 }

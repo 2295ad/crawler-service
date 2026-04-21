@@ -10,6 +10,6 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Builder
 public class UserDTO {
-  private String firstName;
+  private String transaction;
   private String lastName;
 }

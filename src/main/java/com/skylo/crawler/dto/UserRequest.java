@@ -11,5 +11,5 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Builder
 public class UserRequest {
-  @NotBlank private String userId;
+  @NotBlank private String transaction;
 }
